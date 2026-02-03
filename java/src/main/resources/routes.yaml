@@ -1,0 +1,5 @@
+routes:
+  - path: /accounts/**
+    target: http://localhost:8083
+  - path: /jobs/**
+    target: http://localhost:8087
